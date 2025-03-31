@@ -66,3 +66,14 @@ ___
 | Check for active processes | SELECT name, pid, path FROM processes LIMIT 5; |
 | Show listening network ports | SELECT * FROM listening_ports; |
 | Get Installed packages (ex. RPM-based systems) | SELECT name, version FROM rpm_packages; |
+
+
+# Pros & Cons of Osquery
+
+
+| Pros     | Cons      |
+| ------------- | ------------- |
+| Lightweight service | Requires a SIEM such as Wazuh or Elastic to get maximum value |
+| Easy to integrate | Potential security gaps |
+| Open source & Free | Doesn't have automated response capabilities |
+| Supports many OS's | Isn't easily scalable |
