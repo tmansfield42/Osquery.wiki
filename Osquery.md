@@ -51,3 +51,17 @@ ___
 
 - Configure [osquery.conf](https://documentation.wazuh.com/current/user-manual/capabilities/system-inventory/osquery.html) found at the link provided.
 
+
+### DONT KNOW WHAT TO PUT HERE 
+
+- Restart wazuh-dashboard, wazuh-indexer and wazuh-manager
+
+___
+
+# Other Osquery features
+
+| Function     | Input      |
+| ------------- | ------------- |
+| List all logged-in users | SELECT * FROM logged_in_users; |
+| Check for active processes | SELECT name, pid, path FROM processes LIMIT 5; |
+
