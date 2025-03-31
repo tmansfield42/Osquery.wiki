@@ -52,7 +52,11 @@ ___
 - Configure [osquery.conf](https://documentation.wazuh.com/current/user-manual/capabilities/system-inventory/osquery.html) found at the link provided.
 
 
-### DONT KNOW WHAT TO PUT HERE 
+### Wazuh
+
+- Make sure the osquery module is enabled in wazuh and looks for OSquery logs
+
+![image](https://github.com/user-attachments/assets/f3f4aacb-1d5c-4ee5-b15a-039ca0f93b89)
 
 - Restart wazuh-dashboard, wazuh-indexer and wazuh-manager
 
