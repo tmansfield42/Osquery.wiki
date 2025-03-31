@@ -36,5 +36,18 @@ ___
 - You analyze or **forward the logs to a central solution** (like Wazuh) for alerting, correlation, and archiving.
 
 
+# Installation
 
+- Install osquery onto the machine
+
+```
+   sudo yum install osquery 
+
+   sudo systemctl enable osqueryd 
+
+   sudo systemctl start osqueryd 
+
+```
+
+- Configure [osquery.conf](https://documentation.wazuh.com/current/user-manual/capabilities/system-inventory/osquery.html) found at the link provided.
 
