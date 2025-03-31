@@ -1,4 +1,4 @@
-# Osquery Research
+# Osquery Research - [Video](https://youtu.be/5IQI5kcFgcU)
 
 Osquery is a query tool that was developed by Facebook, there are two forms it comes in, the daemon process and the shell.
 ___
