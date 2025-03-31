@@ -64,4 +64,5 @@ ___
 | ------------- | ------------- |
 | List all logged-in users | SELECT * FROM logged_in_users; |
 | Check for active processes | SELECT name, pid, path FROM processes LIMIT 5; |
-
+| Show listening network ports | SELECT * FROM listening_ports; |
+| Get Installed packages (ex. RPM-based systems) | SELECT name, version FROM rpm_packages; |
